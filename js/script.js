@@ -33,15 +33,16 @@ const LAYER_CONFIG = [{
   speed: 15,
   opacity: 0.4
 }];
-const IMAGE_PATHS = ['../images/09-21-2026-Judah-stuffed-smiley.jpg', 
-'../images/1-11-16-24.jpg', 
-'../images/3-11-16-24-b.jpg', 
+/* 151 images */
+const IMAGE_PATHS = ['../images/1-11-16-24.jpg', 
+'../images/2-11-16-24-b.jpg', 
 '../images/3-11-16-24-c.jpg', 
 '../images/4-11-16-24-d.jpg', 
 '../images/5-11-16-24-e.jpg', 
 '../images/6-image2.jpg', 
 '../images/7-image3.jpg', 
 '../images/8-image5.jpg', 
+'../images/09-21-2026-Judah-stuffed-smiley.jpg', 
 '../images/9-20-26.jpg', 
 '../images/9-20-26-2.jpg', 
 '../images/9-image6.jpg', 
